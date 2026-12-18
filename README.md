@@ -18,6 +18,12 @@ LT-Spice
 
 
 ## SIMULATION OUTPUT:
+<img width="949" height="1599" alt="image" src="https://github.com/user-attachments/assets/1f58769a-7ac0-44ff-802b-038724a812f8" />
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/cdaa4524-1f9e-4be4-a583-41983cf1f4cb" />
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/6f7d24bb-8237-47d0-b148-5531e2911368" />
+
 
 
 ## RESULT :
